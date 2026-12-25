@@ -1,5 +1,7 @@
 # Maximal energy bounds fail for the stochastic Allen-Cahn equation with critical quadratic noise
 
+Zenodo: [doi:10.5281/zenodo.23329492](https://doi.org/10.5281/zenodo.23329492) (all versions).
+
 Yitzchak Shmalo
 
 The paper (`paper/main.pdf`) answers Problems 4 and 5 of A. Agresti and M. Veraar, *Nonlinear SPDEs and maximal
